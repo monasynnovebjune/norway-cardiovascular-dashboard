@@ -25,7 +25,7 @@ Dataset: Cardiovascular diseases in Norway (2021–2025)
 - Public health data analysis
 
 ## Dashboard preview
-Dashboard overview
+Dashboard_overview_hjerte-og karsykdommer i Norge 2021-2025.png
 
 ## Key findings
 - Hypertension increased over the study period.
